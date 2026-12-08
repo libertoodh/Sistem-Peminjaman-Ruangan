@@ -5,6 +5,7 @@ import { getDayOverview } from "@/server/services/availability";
 import { isValidDateString, todayWita } from "@/lib/time";
 import { Button, Card, EmptyState, Input, PageHeader } from "@/components/ui";
 import { RoomCard } from "@/components/room-card";
+import { AiRoomSearch } from "@/components/ai-room-search";
 
 export const dynamic = "force-dynamic";
 
@@ -50,6 +51,8 @@ export default async function RoomsPage({
         title="Katalog Ruangan"
         description="Ruangan kampus IDB Bali yang dapat diajukan peminjaman, lengkap dengan foto, fasilitas, dan ketersediaan."
       />
+
+      <AiRoomSearch />
 
       <Card className="p-4">
         <form method="get" className="flex flex-col gap-3 sm:flex-row sm:items-end">
